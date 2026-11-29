@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Serhii Kupriienko — Architecting Deterministic Open-Source Systems">
+  <defs>
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#171E28" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="14" fill="#090B0E"/>
+  <rect width="1200" height="280" rx="14" fill="url(#gridDark)" opacity="0.9"/>
+  <rect x="1" y="1" width="1198" height="278" rx="13" fill="none" stroke="#232D3B" stroke-width="1.5"/>
+
+  <!-- Geometric Loom Constellation (Left) -->
+  <g stroke="#36455A" stroke-width="1.5" fill="none">
+    <line x1="68" y1="68" x2="148" y2="54"/>
+    <line x1="148" y1="54" x2="216" y2="96"/>
+    <line x1="68" y1="68" x2="112" y2="144"/>
+    <line x1="112" y1="144" x2="216" y2="96"/>
+    <line x1="112" y1="144" x2="72" y2="214"/>
+    <line x1="112" y1="144" x2="188" y2="196"/>
+    <line x1="216" y1="96" x2="252" y2="168"/>
+    <line x1="188" y1="196" x2="252" y2="168"/>
+    <line x1="72" y1="214" x2="188" y2="196"/>
+  </g>
+  <circle cx="68" cy="68" r="5" fill="#F59E0B"/>
+  <circle cx="148" cy="54" r="6" fill="#10B981"/>
+  <circle cx="216" cy="96" r="5" fill="#38BDF8"/>
+  <circle cx="112" cy="144" r="7" fill="#F59E0B"/>
+  <circle cx="72" cy="214" r="5" fill="#10B981"/>
+  <circle cx="188" cy="196" r="6" fill="#38BDF8"/>
+  <circle cx="252" cy="168" r="5" fill="#10B981"/>
+
+  <!-- Content (Right of Constellation) -->
+  <text x="310" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#10B981">
+    PYTHON · RUST · AI INFRASTRUCTURE · <tspan fill="#F59E0B">AGENTIC PROTOCOLS &amp; RAG</tspan> · EDGE SECURITY
+  </text>
+
+  <text x="310" y="114" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#F8FAFC">
+    Architecting Deterministic Open-Source Systems.
+  </text>
+
+  <text x="310" y="156" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#CBD5E1">
+    <tspan fill="#F59E0B" font-weight="700">1M+/mo</tspan> PyPI Downloads  ·  <tspan fill="#10B981" font-weight="700">1M+/yr</tspan> Users  ·  <tspan fill="#38BDF8" font-weight="700">533.70 ops/s</tspan> Rust NLP  ·  <tspan fill="#F59E0B" font-weight="700">~0.08 ms</tspan> MCP Security
+  </text>
+
+  <line x1="310" y1="180" x2="1140" y2="180" stroke="#232D3B" stroke-width="1"/>
+
+  <rect x="310" y="200" width="388" height="42" rx="9" fill="#10B981"/>
+  <text x="504" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#052E16">
+    Interactive 19-Pkg AI Lab -> skupriienko.github.io
+  </text>
+
+  <text x="722" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#94A3B8">
+    pause-effect · mcp-trust-spend-guard · qloom · quipu
+  </text>
+</svg>

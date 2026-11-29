@@ -1,47 +1,82 @@
-## Serhii Kupriienko
+<div align="center">
+  <a href="https://skupriienko.github.io/#ai-lab">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+      <img alt="Serhii Kupriienko — Architecting Deterministic Open-Source Systems" src="assets/banner-light.svg" width="100%">
+    </picture>
+  </a>
+</div>
 
-**Software & Systems Engineer · Python & Rust · Package Ecosystems, Supply Chain & Edge Security**
+<p align="center">
+  <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-19_Live_Tools-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab"></a>
+  <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-30%2B-0F172A?style=flat-square&logo=github&logoColor=white" alt="Public Repositories"></a>
+</p>
 
-> *Transforming packaging and infrastructure chaos into predictable stability.*
+## Serhii Kupriienko (`@skupriienko`)
 
-With **5+ years** across Python, multi-platform package distribution, production Linux systems, I build reproducible build pipelines, resilient backend services, and hardened infrastructure across e-commerce, high-traffic web (**1M+ annual users**), ML/data, and security domains. Former History PhD turned Engineer—applying the same analytical rigor from deciphering historical manuscripts to untangling dependency graphs, binary ABI issues, and full-stack production bottlenecks.
+**Software & Systems Engineer · Python & Rust · Cross-Platform Packaging · AI Protocols & Edge Security**
 
-[![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/serhii-kupriienko/)
-[![Repositories](https://img.shields.io/badge/Public_Repos-29+-1e293b?style=flat-square&logo=github&logoColor=white)](https://github.com/skupriienko?tab=repositories)
+I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship zero-dependency AI standards in **Python & Rust**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
----
-
-### What I Do
-
-- **Package Ecosystems & Reproducible Builds** — Cross-platform distribution across `PyPI` (`wheel`), `conda-forge` (`conda-build`), and `Cargo` on **Linux (`x86_64`/`ARM64`)**, **macOS**, and **Windows/MSYS2**—solving Python version migrations, CUDA compatibility, and ABI/linkage issues.
-- **Production Linux, Edge Defense & Hardening** — End-to-end diagnostics and operations (`DNS → Cloudflare WAF/CDN → Nginx → App → DB`) for **1M+ user** platforms: custom Cloudflare WAF & AI-scraper mitigation (**60%+ origin traffic offloaded**), web-exposure auditing (CWE-552/200), zero-downtime migrations, KVM/QEMU virtualization, and deterministic Bash DR/backup automation.
-- **Supply Chain & Application Security** — Dependency/vulnerability auditing, pre-flight security sentinels, API/endpoint hardening, and deterministic release workflows.
-- **Backend, Data & AI-Native Tooling** — Async APIs & ETL pipelines (`FastAPI`, `Pydantic`, `asyncio`, `PostgreSQL`, `MariaDB`), strict QA gates (`ruff`, `pyright`, `pytest`, `pre-commit`), memory-safe **Rust** CLI utilities, and agentic/MLOps workflows (`Gemini`, `Antigravity`, `MCP`).
-
----
-
-### Selected Open Source
-
-| Project | Focus | Description |
-| :--- | :--- | :--- |
-| **[quipu](https://github.com/skupriienko/quipu)** | AI Data / Provenance | Zero-dependency `.quipu` serialization format with columnar checksums, T0–T3 taint tiers, SHA-256 seals, and MCP server |
-| **[qloom](https://github.com/skupriienko/qloom)** | AI Agents / State | Zero-dependency `.qloom` 6-plane agent state, Bernstein parallel DAG, and context-compaction dialect (`L4→L0`) with MCP server |
-| **[Conda-world-cheatsheet](https://github.com/skupriienko/Conda-world-cheatsheet)** | Packaging | Practical field guide to Conda environments, dependency resolution, and package builds |
-| **[Ukrainian-Stopwords](https://github.com/skupriienko/Ukrainian-Stopwords)** | NLP / Dataset | ~2,000 curated Ukrainian stop words widely used in text-processing pipelines |
-| **[Ukrainian-Sentiment-Analysis](https://github.com/skupriienko/Ukrainian-Sentiment-Analysis)** | NLP / Lexicon | Curated Ukrainian vocabulary and assets for sentiment analysis |
+-> **Test 19 tools live in your browser (zero signup):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
 
 ---
 
-### Core Stack & Tooling
+### Flagship Open Standards & Security Gateways
 
-| Area | Technologies *(ordered by depth)* |
+| Project | Focus | Scale & Architecture | Live Lab |
+| :--- | :--- | :--- | :--- |
+| **[pause-effect](https://github.com/skupriienko/pause-effect)** | Zero-GPU Sparse NLP (`MIT`) | Scans `2%–8%` pause-anchored tokens at **533.70 ops/sec** (`3.74x` Rust `cdylib`) + 8k context skeletonizer | [Try Live](https://skupriienko.github.io/#ai-lab) |
+| **[mcp-trust-spend-guard](https://github.com/skupriienko/mcp-trust-spend-guard)** | L7 MCP Security (`Apache-2.0`) | **~0.08 ms/call** STDIO sanitizer, `SHA-256` `mcp-lock.json` pinning, OWASP MCP03 scan & 3-strike breaker | [Try Live](https://skupriienko.github.io/#ai-lab) |
+| **[qloom](https://github.com/skupriienko/qloom)** | Agent State & Waves (`MIT`) | `QLOOM/2.0` 6-plane algebraic state (`@charter..@pulse`), `L4->L0` compaction, Bernstein R/W waves | [Try Live](https://skupriienko.github.io/#ai-lab) |
+| **[quipu](https://github.com/skupriienko/quipu)** | Tabular Data & Seals (`MIT`) | `QUIPU/2.0` lossless JSON bijection, typed `@table` grids, double-entry math (`^sum`, `^net`), `SHA-256` seals | [Try Live](https://skupriienko.github.io/#ai-lab) |
+
+---
+
+### Agentic Infrastructure, Verification & NLP Ecosystem (`19+` Additional Repositories)
+
+- **Multi-Agent Orchestration, Retrieval & Memory:**
+  [concurrency-gate](https://github.com/skupriienko/concurrency-gate) (Bernstein RAW/WAR/WAW scheduler) ·
+  [bounded-search](https://github.com/skupriienko/bounded-search) (4-step token-capped search funnel) ·
+  [mcp-chaining](https://github.com/skupriienko/mcp-chaining) (NetworkX DAG & FSM sub-loops) ·
+  [tool-chaining](https://github.com/skupriienko/tool-chaining) (10-class sliding-window orchestrator) ·
+  [expel](https://github.com/skupriienko/expel) (SQLite FTS5 experiential error memory)
+- **Safety, AST Analysis, Specs & Harnesses:**
+  [skill-scanner](https://github.com/skupriienko/skill-scanner) (static security audit) ·
+  [code-graph](https://github.com/skupriienko/code-graph) (Python AST blast radius) ·
+  [hook-guard](https://github.com/skupriienko/hook-guard) (8,000-char streaming truncation defense) ·
+  [fuzz-state-machine](https://github.com/skupriienko/fuzz-state-machine) (7-law planner fuzzer) ·
+  [ai-native-sdlc](https://github.com/skupriienko/ai-native-sdlc) (6-phase spec-to-release engine) ·
+  [l2-meta-harness](https://github.com/skupriienko/l2-meta-harness) (drift & budget auditor) ·
+  [ste-writer](https://github.com/skupriienko/ste-writer) (ASD-STE100 Issue 9 linter) ·
+  [skill-breed](https://github.com/skupriienko/skill-breed) (FSM skill synthesis)
+- **NLP, Packaging & Data Hits:**
+  [ukrainian-stopwords](https://github.com/skupriienko/ukrainian-stopwords) (`66★`) ·
+  [awesome-python-learning](https://github.com/skupriienko/awesome-python-learning) (`47★`) ·
+  [ukrainian-sentiment](https://github.com/skupriienko/ukrainian-sentiment) (`15★`) ·
+  [conda-world-cheatsheet](https://github.com/skupriienko/conda-world-cheatsheet) (`8★`) ·
+  [python-colab-postgres](https://github.com/skupriienko/python-colab-postgres) (`4★`) ·
+  [pyxtract](https://github.com/skupriienko/pyxtract) (`1★`)
+
+---
+
+### Core Production Stack & Engineering Capabilities
+
+| Cluster | Technologies & Verified Engineering Practices |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1e293b?style=flat-square&logo=gnubash&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-1e293b?style=flat-square&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-1e293b?style=flat-square&logo=rust&logoColor=white) &nbsp;·&nbsp; `asyncio` `strict-typing` |
-| **Packaging & Supply Chain** | ![PyPI](https://img.shields.io/badge/PyPI_%2F_wheel-1e293b?style=flat-square&logo=pypi&logoColor=white) ![Conda-Forge](https://img.shields.io/badge/conda--forge-1e293b?style=flat-square&logo=anaconda&logoColor=white) ![Cargo](https://img.shields.io/badge/Cargo-1e293b?style=flat-square&logo=rust&logoColor=white) &nbsp;·&nbsp; `conda-build` `setuptools-scm` `Vuln & Supply Chain Auditing` |
-| **Native Builds & ABI** | ![CMake](https://img.shields.io/badge/CMake-1e293b?style=flat-square&logo=cmake&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-1e293b?style=flat-square&logo=nvidia&logoColor=white) &nbsp;·&nbsp; `GNU Make` `Meson` `GCC/Clang/MSVC` `ldd` `otool` `patchelf` `dumpbin` |
-| **Systems, Edge & Cloud** | ![Linux](https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare_WAF-1e293b?style=flat-square&logo=cloudflare&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-1e293b?style=flat-square&logo=nginx&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-1e293b?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1e293b?style=flat-square&logo=githubactions&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-1e293b?style=flat-square&logo=apple&logoColor=white) &nbsp;·&nbsp; `RHEL/CentOS` `Ubuntu` `systemd` `KVM/QEMU` `Windows/MSYS2` |
-| **Backend, DBs & AI** | ![FastAPI](https://img.shields.io/badge/FastAPI-1e293b?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-1e293b?style=flat-square&logo=pydantic&logoColor=white) ![Pytest](https://img.shields.io/badge/pytest-1e293b?style=flat-square&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-1e293b?style=flat-square&logo=ruff&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-1e293b?style=flat-square&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_%2F_Agents-1e293b?style=flat-square&logo=googlegemini&logoColor=white) &nbsp;·&nbsp; `Pyright` `pre-commit` `Antigravity` `MLOps` |
+| **1. Languages & Services** | `Python` (`5+y`: `asyncio`, `FastAPI`, `Pydantic`, `Pandas`, strict typing) · `Rust` (memory-safe `cdylib` FFI & std-only CLI) · `Vanilla ES6+ / HTML5 Canvas` · `Bash` (`5+y`) · `C/C++` |
+| **2. Packaging & Binary ABI** | `PyPI / wheel` (`5+y`) · `conda-forge / conda-build` (`--only-binary`, `cp310–cp314` migrations) · `Cargo` · `setuptools-scm` · `CMake / Meson / Make` · `GCC / Clang / MSVC` · `MSYS2` (`4+y`) · `CUDA` · `patchelf / ldd / otool / dumpbin` |
+| **3. AI Protocols, RAG & Docs** | `MCP / A2A / WebMCP` · `Agentic RAG` (`llms.txt`, RFC 9727, ARD, `auth.md`) · `Docling / TableFormer / PyMuPDF / python-docx / lxml` · `SQLite FTS5` · `Knowledge Graphs` · `Ukrainian & Multilingual NLP` |
+| **4. Edge & Supply-Chain Sec** | `Cloudflare WAF` (60%+ scraper offload, mTLS, TLS 1.3) · `OWASP MCP03` · `Strict CSP / Trusted Types / SHA-384 SRI` · `systemd ProtectSystem=strict` · `CVE / Dependency Auditing` |
+| **5. Infra & Zero-Downtime** | `Linux` (`5+y`) · `macOS` (`5+y`) · `Nginx` · `KVM/QEMU` · `Blue-Green LTS migrations` (`RTO < 60s`) · `AWS S3` (Object Storage) · `Docker` · `GitHub Actions` (`4+y`, SHA-pinned CI) · `PostgreSQL / MariaDB / Redis / SQLite WAL` |
+| **6. QA, Vitals & SEO/AEO** | `pytest` (`4+y`) · `Ruff` · `mypy / Pyright` · `Classic TDD` · `AST Blast-Radius & Fuzzing` · `Core Web Vitals` (`Lighthouse 95–100`) · `Schema.org JSON-LD` |
 
 ---
 
-<sub>Open to discussing package-building internals, supply chain & edge security, Linux infrastructure, ABI debugging, and modern Python/Rust tooling · 🇺🇦 Native · 🇬🇧 Professional · 🇪🇸 Intermediate</sub>
+<p align="center">
+  <strong>Full Showcase & Interactive Lab:</strong> <a href="https://skupriienko.github.io/">skupriienko.github.io</a> &nbsp;·&nbsp;
+  <strong>Connect:</strong> <a href="https://www.linkedin.com/in/serhii-kupriienko/">LinkedIn</a>
+</p>
