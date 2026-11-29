@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-  <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-19_Live_Tools-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab"></a>
+  <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-20_Live_Tools-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab"></a>
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
   <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-30%2B-0F172A?style=flat-square&logo=github&logoColor=white" alt="Public Repositories"></a>
@@ -21,7 +21,7 @@
 
 I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship zero-dependency AI standards in **Python & Rust**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
--> **Test 19 tools live in your browser (zero signup):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
+-> **Test 20 tools live in your browser (zero signup):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
 
 ---
 
@@ -33,6 +33,7 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **[mcp-trust-spend-guard](https://github.com/skupriienko/mcp-trust-spend-guard)** | L7 MCP Security (`Apache-2.0`) | **~0.08 ms/call** STDIO sanitizer, `SHA-256` `mcp-lock.json` pinning, OWASP MCP03 scan & 3-strike breaker | [Try Live](https://skupriienko.github.io/#ai-lab) |
 | **[qloom](https://github.com/skupriienko/qloom)** | Agent State & Waves (`MIT`) | `QLOOM/2.0` 6-plane algebraic state (`@charter..@pulse`), `L4->L0` compaction, Bernstein R/W waves | [Try Live](https://skupriienko.github.io/#ai-lab) |
 | **[quipu](https://github.com/skupriienko/quipu)** | Tabular Data & Seals (`MIT`) | `QUIPU/2.0` lossless JSON bijection, typed `@table` grids, double-entry math (`^sum`, `^net`), `SHA-256` seals | [Try Live](https://skupriienko.github.io/#ai-lab) |
+| **[eloquence-engine](https://github.com/skupriienko/eloquence-engine)** | Human Presentation & Rhetoric (`MIT`) | `v2.1.0` Python + Rust `cdylib` prose auditor, context-gated `ASD-STE100`, 7-Law Rhetorical FSM & 10-tool MCP | [Try Live](https://skupriienko.github.io/#tab-eloquence) |
 
 ---
 
