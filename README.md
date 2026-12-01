@@ -33,7 +33,8 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **[mcp-trust-spend-guard](https://github.com/skupriienko/mcp-trust-spend-guard)** | L7 MCP Security (`Apache-2.0`) | **~0.08 ms/call** STDIO sanitizer, `SHA-256` `mcp-lock.json` pinning, OWASP MCP03 scan & 3-strike breaker | [Try Live](https://skupriienko.github.io/#ai-lab) |
 | **[qloom](https://github.com/skupriienko/qloom)** | Agent State & Waves (`MIT`) | `QLOOM/2.0` 6-plane algebraic state (`@charter..@pulse`), `L4->L0` compaction, Bernstein R/W waves | [Try Live](https://skupriienko.github.io/#ai-lab) |
 | **[quipu](https://github.com/skupriienko/quipu)** | Tabular Data & Seals (`MIT`) | `QUIPU/2.0` lossless JSON bijection, typed `@table` grids, double-entry math (`^sum`, `^net`), `SHA-256` seals | [Try Live](https://skupriienko.github.io/#ai-lab) |
-| **[eloquence-engine](https://github.com/skupriienko/eloquence-engine)** | Human Presentation & Rhetoric (`MIT`) | `v2.1.0` Python + Rust `cdylib` prose auditor, context-gated `ASD-STE100`, 7-Law Rhetorical FSM & 10-tool MCP | [Try Live](https://skupriienko.github.io/#tab-eloquence) |
+| **[eloquence-engine](https://github.com/skupriienko/eloquence-engine)** | Human Presentation & Rhetoric (`MIT`) | `v2.2.0` Python + Rust `cdylib` prose auditor, context-gated `ASD-STE100`, 7-Law Rhetorical FSM & 11-tool MCP | [Try Live](https://skupriienko.github.io/#tab-eloquence) |
+| **[rationale-engine](https://github.com/skupriienko/rationale-engine)** | First-Principles 5-Layer Rationale (`MIT`) | `v2.0.0` Python + Pure Safe Rust (`#![forbid(unsafe_code)]`) decision auditor (`Generic`, `SE`, `AI/ML`), 8-audience rigor advisor, 42 rules, MCDA sensitivity, 7 formats & 12-tool MCP | [Try Live](https://skupriienko.github.io/#tab-rationale) |
 
 ---
 
