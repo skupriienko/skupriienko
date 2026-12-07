@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-Expanded-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab Expanded"></a>
-  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-93-0F172A?style=flat-square&logo=github&logoColor=white" alt="93 Public Repositories"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-96-0F172A?style=flat-square&logo=github&logoColor=white" alt="96 Public Repositories"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/Zero_Dependencies-Python_%2B_Pure_Safe_Rust-1D4ED8?style=flat-square&logo=rust&logoColor=white" alt="Zero Dependencies"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -20,7 +20,7 @@
 
 **Software & Systems Engineer · Python & Pure Safe Rust · Cross-Platform Packaging · Deterministic AI Protocols & Edge Security**
 
-I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **93+ zero-dependency open-source tools** in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
+I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **96+ zero-dependency open-source tools** in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
 -> **Explore the Interactive AI Lab (zero signup, runs in browser):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
 
@@ -44,7 +44,7 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 
 ---
 
-### 8-Cluster Global Diamond Directory (`62` Public Prototypes + `26` Core Engines + NLP/Data)
+### 8-Cluster Global Diamond Directory (`65` Public Prototypes + `26` Core Engines + NLP/Data)
 
 > Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
 
@@ -85,7 +85,7 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 </details>
 
 <details>
-<summary><strong>Cluster 3 · Test Reliability, Chaos, Security & Supply Chain</strong> (13 repositories)</summary>
+<summary><strong>Cluster 3 · Test Reliability, Chaos, Security & Supply Chain</strong> (16 repositories)</summary>
 
 - **[mcp-trust-spend-guard](https://github.com/skupriienko/mcp-trust-spend-guard)** — L7 STDIO MCP sanitizer (~0.08 ms/call), SHA-256 lockfile pinning & 3-strike breaker
 - **[skill-scanner](https://github.com/skupriienko/skill-scanner)** — Static security & multiline prompt-injection scanner for AI agent skills
@@ -100,6 +100,9 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 - **[kintsugi-chaos-neznaiko-resilience](https://github.com/skupriienko/kintsugi-chaos-neznaiko-resilience)** — Incident Golden-Seam invariant verifier, naive-agent chaos & Via-Negativa shell linter
 - **[epistemic-redteam-anomaly-sentry](https://github.com/skupriienko/epistemic-redteam-anomaly-sentry)** — Primary-source citation Geiger counter, Black-Mirror abuse matrix & backdoor AST scan
 - **[symbiotic-clinical-protocol-qa](https://github.com/skupriienko/symbiotic-clinical-protocol-qa)** — Non-diagnostic software-QA verifier for HL7 FHIR contraindication & milestone FSMs
+- **[cra-csaf-openvex-linter](https://github.com/skupriienko/cra-csaf-openvex-linter)** — EU CRA CSAF 2.0, OpenVEX v0.2.0, SBOM, ENISA EUVD & 24h Art. 14 SRP linter + MCP
+- **[pci-643-script-sentinel](https://github.com/skupriienko/pci-643-script-sentinel)** — PCI DSS 4.0.1 6.4.3 & 11.6.1 payment-script authorization, SRI/CSP & QSA ledger + MCP
+- **[wbcsd-pact-v3-pcf-gate](https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate)** — WBCSD PACT v3.0.0 ProductFootprint JSON Schema, Decimal mass-balance & OIDC/Events gate + MCP
 
 </details>
 
