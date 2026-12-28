@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-Expanded-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab Expanded"></a>
-  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-147-0F172A?style=flat-square&logo=github&logoColor=white" alt="147 Public Repositories"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-149-0F172A?style=flat-square&logo=github&logoColor=white" alt="149 Public Repositories"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/Zero_Dependencies-Python_%2B_Pure_Safe_Rust-1D4ED8?style=flat-square&logo=rust&logoColor=white" alt="Zero Dependencies"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -20,7 +20,7 @@
 
 **Software & Systems Engineer · Python & Pure Safe Rust · Cross-Platform Packaging · Deterministic AI Protocols & Edge Security**
 
-I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **147 public repositories** (**145** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **21-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
+I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **149 public repositories** (**147** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **21-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
 -> **Explore the Interactive AI Lab (zero signup, runs in browser):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
 
@@ -43,16 +43,19 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **[taxis](https://github.com/skupriienko/taxis)** | Subagent Taxonomy (`Apache-2.0`) | `v1.0.4` 28-role cognitive taxonomy, Rezaei BWM capability weighting, Bernstein verification & 8-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[siglum](https://github.com/skupriienko/siglum)** | OKF v0.3 Validator (`Apache-2.0`) | `v0.1.3` trust-tier provenance (`I204`), URI/path escape guard (`E301`), lifecycle conflict solver & Stdio MCP | [Overview](https://skupriienko.github.io/) |
 | **[semver-gate](https://github.com/skupriienko/semver-gate)** | API & Wheel Gate (`MIT`) | `v1.0.4` AST API contract diff, PEP 562/561/770 wheel security, Classic TDD witness gate & 8-tool MCP | [Overview](https://skupriienko.github.io/) |
+| **[verbwire](https://github.com/skupriienko/verbwire)** | CPDLC Stdio Wire (`Apache-2.0`) | `v0.1.0` `85-95%` agent log compression via column-zero `@@TOKEN` frames, atomic SHA-256 CAS `SPILL`/`SLICE`, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
+| **[symlease](https://github.com/skupriienko/symlease)** | AST Symbol Leases (`Apache-2.0`) | `v0.1.0` zero-copy parallel agent editing (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL leases, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 
 ---
 
-### 8-Cluster Global Diamond Directory (`67` Track-3 BWI Prototypes + `35` OSS Core + `31` Business Gateways + `12` Heritage)
+### 8-Cluster Global Diamond Directory (`67` Track-3 BWI Prototypes + `37` OSS Core + `31` Business Gateways + `12` Heritage)
 
 > Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
 
 <details>
-<summary><strong>Cluster 1 · Multi-Agent Orchestration, Protocols & Consensus</strong> (17 repositories)</summary>
+<summary><strong>Cluster 1 · Multi-Agent Orchestration, Protocols & Consensus</strong> (18 repositories)</summary>
 
+- **[verbwire](https://github.com/skupriienko/verbwire)**: `v0.1.0` column-zero `@@TOKEN` CPDLC stdio wire protocol, atomic SHA-256 CAS `SPILL`/`SLICE` (`85-95%` token savings), Pure Safe Rust worker & 6-tool MCP
 - **[qloom](https://github.com/skupriienko/qloom)**: `v2.0.5` QLOOM/2.0 6-plane algebraic agent state, Bernstein R/W waves & provenance + MCP
 - **[quipu](https://github.com/skupriienko/quipu)**: `v2.1.3` QUIPU/2.1 lossless columnar tabular format, double-entry math & SHA-256 seals + MCP
 - **[git-cortex](https://github.com/skupriienko/git-cortex)**: `v1.0.1` zero-dep Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & focus router, Pure Safe Rust `#![forbid(unsafe_code)]`, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`) & 19-tool MCP
@@ -74,8 +77,9 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 </details>
 
 <details>
-<summary><strong>Cluster 2 · Code Intelligence, AST Refactoring & Rust/FFI</strong> (13 repositories)</summary>
+<summary><strong>Cluster 2 · Code Intelligence, AST Refactoring & Rust/FFI</strong> (14 repositories)</summary>
 
+- **[symlease](https://github.com/skupriienko/symlease)**: `v0.1.0` zero-copy parallel agent editing via AST signature vs body hashes (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL & 6-tool MCP
 - **[amdahl-liebig](https://github.com/skupriienko/amdahl-liebig)**: Deterministic Amdahl/Gunther USL concurrency fitter, Liebig's Barrel bottleneck solver, Debye file heat & Critical-Period lock-in auditor + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
 - **[smt-cad](https://github.com/skupriienko/smt-cad)**: Deterministic SMT parametric geometry, compliant flexure synthesis, G-code envelope verification & Kalman residual calibration + MCP
 
