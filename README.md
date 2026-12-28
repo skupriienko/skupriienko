@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-Expanded-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab Expanded"></a>
-  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-149-0F172A?style=flat-square&logo=github&logoColor=white" alt="149 Public Repositories"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-150-0F172A?style=flat-square&logo=github&logoColor=white" alt="150 Public Repositories"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/Zero_Dependencies-Python_%2B_Pure_Safe_Rust-1D4ED8?style=flat-square&logo=rust&logoColor=white" alt="Zero Dependencies"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -20,7 +20,7 @@
 
 **Software & Systems Engineer · Python & Pure Safe Rust · Cross-Platform Packaging · Deterministic AI Protocols & Edge Security**
 
-I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **149 public repositories** (**147** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **21-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
+I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **150 public repositories** (**148** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **21-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
 -> **Explore the Interactive AI Lab (zero signup, runs in browser):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
 
@@ -45,10 +45,11 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **[semver-gate](https://github.com/skupriienko/semver-gate)** | API & Wheel Gate (`MIT`) | `v1.0.4` AST API contract diff, PEP 562/561/770 wheel security, Classic TDD witness gate & 8-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[verbwire](https://github.com/skupriienko/verbwire)** | CPDLC Stdio Wire (`Apache-2.0`) | `v0.1.0` `85-95%` agent log compression via column-zero `@@TOKEN` frames, atomic SHA-256 CAS `SPILL`/`SLICE`, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[symlease](https://github.com/skupriienko/symlease)** | AST Symbol Leases (`Apache-2.0`) | `v0.1.0` zero-copy parallel agent editing (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL leases, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
+| **[grayck](https://github.com/skupriienko/grayck)** | Deontic Compiler (`Apache-2.0`) | `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier 2-color ROBDD prover (`<=64` vars), `@bwc_contract` HD=1 flip-test verifier, Pure Safe Rust worker (`13.62x`) & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 
 ---
 
-### 8-Cluster Global Diamond Directory (`67` Track-3 BWI Prototypes + `37` OSS Core + `31` Business Gateways + `12` Heritage)
+### 8-Cluster Global Diamond Directory (`67` Track-3 BWI Prototypes + `38` OSS Core + `31` Business Gateways + `12` Heritage)
 
 > Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
 
@@ -125,8 +126,9 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 </details>
 
 <details>
-<summary><strong>Cluster 4 · Spec-Driven Engineering, Governance & Harnesses</strong> (14 repositories)</summary>
+<summary><strong>Cluster 4 · Spec-Driven Engineering, Governance & Harnesses</strong> (15 repositories)</summary>
 
+- **[grayck](https://github.com/skupriienko/grayck)**: `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier 2-color bitset/ROBDD prover (`<=64` vars), `@bwc_contract` HD=1 flip-test synthesizer, Pure Safe Rust worker & 6-tool MCP
 - **[agent-ready](https://github.com/skupriienko/agent-ready)**: 12-pillar static CI/CD & live-URL scanner for AI agent web readiness, `llms.txt`, RFC 9727/9728, MCP server cards, A2A, WebMCP & Bot Auth + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
 - **[specdrift](https://github.com/skupriienko/specdrift)**: Deterministic AST-to-spec drift detector enforcing EARS/SDD contract parity across code & docs + MCP
 - **[context-cascade](https://github.com/skupriienko/context-cascade)**: 5-layer Cascade Context Mapping (`L0-L4`) token budget linter, KV-cache stability auditor, polarity conflict detector & progressive-disclosure optimizer + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
