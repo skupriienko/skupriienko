@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="5-Layer Deterministic Systems and Agent Stack">
+  <rect width="1200" height="370" rx="14" fill="#090B0E"/>
+  <rect x="1" y="1" width="1198" height="368" rx="13" fill="none" stroke="#232D3B" stroke-width="1.5"/>
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.2" fill="#10B981">
+    5-LAYER DETERMINISTIC SYSTEMS &amp; FORMAL VERIFICATION STACK · 0 PYTHON DEPS · #![forbid(unsafe_code)] RUST
+  </text>
+
+  <!-- L1 -->
+  <rect x="32" y="52" width="1136" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38BDF8">L1 MEMORY &amp; WIRE</text>
+  <text x="235" y="83" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">git-cortex (99.6% R@10) · quipu (QUIPU/2.1) · qloom (QLOOM/2.0) · pulse-spine (WAL) · verbwire (85-95% stdio)</text>
+
+  <!-- L2 -->
+  <rect x="32" y="114" width="1136" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#F59E0B">L2 APPSEC &amp; POLICY</text>
+  <text x="235" y="145" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">trifecta-guard (U &amp; S &amp; E = empty, Dinic cut) · mcp-spendguard (~0.08 ms) · grayck (64-var ROBDD) · skill-scanner · hook-guard</text>
+
+  <!-- L3 -->
+  <rect x="32" y="176" width="1136" height="52" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="48" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#10B981">L3 FORMAL PROVERS</text>
+  <text x="235" y="207" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">exact-lens (Z^8 SI + Galois) · idemp-wcet (f^2=f + Thompson NFA) · witness-parity (Py&lt;-&gt;Rust + D-Alg) · hermetic-atom (Merkle + AtomicTxn)</text>
+
+  <!-- L4 -->
+  <rect x="32" y="238" width="1136" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="269" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#A78BFA">L4 MULTI-AGENT DAG</text>
+  <text x="235" y="269" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">roster-engine (BM25 + Bernstein) · taxis (28-role BWM) · rostra (Dung AF) · symlease (Cahill SSI) · rationale-engine · semver-gate</text>
+
+  <!-- L5 -->
+  <rect x="32" y="300" width="1136" height="52" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#34D399">L5 SPARSE NLP &amp; WEB</text>
+  <text x="235" y="331" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">pause-effect (533.70 ops/s) · eloquence-engine (ASD-STE100) · pravopys (2026) · agent-ready (llms.txt/MCP) · context-cascade (L0-L4)</text>
+</svg>

@@ -11,8 +11,8 @@
 </div>
 
 <p align="center">
-  <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-Expanded-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab Expanded"></a>
-  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-150-0F172A?style=flat-square&logo=github&logoColor=white" alt="150 Public Repositories"></a>
+  <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-22_Engines-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab 22 Engines"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-155-0F172A?style=flat-square&logo=github&logoColor=white" alt="155 Public Repositories"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/Zero_Dependencies-Python_%2B_Pure_Safe_Rust-1D4ED8?style=flat-square&logo=rust&logoColor=white" alt="Zero Dependencies"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -22,9 +22,48 @@
 
 **Software & Systems Engineer · Python & Pure Safe Rust · Cross-Platform Packaging · Deterministic AI Protocols & Edge Security**
 
-I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **150 public repositories** (**148** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **21-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
+I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **155 public repositories** (**153** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **22-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
 -> **Explore the Interactive AI Lab (zero signup, runs in browser):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
+
+<div align="center">
+  <a href="https://skupriienko.github.io/#tab-formal-verify">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
+      <img alt="5-Layer Deterministic Systems and Formal Verification Stack" src="assets/architecture-light.svg" width="100%">
+    </picture>
+  </a>
+</div>
+
+<details>
+<summary><strong>30-Second Zero-Install Quickstart (CLI &amp; Stdio MCP)</strong></summary>
+
+```bash
+# Run any zero-dependency formal verifier or AI protocol immediately with uvx
+uvx --from "git+https://github.com/skupriienko/trifecta-guard.git" trifecta-guard --help
+uvx --from "git+https://github.com/skupriienko/exact-lens.git" exact-lens --help
+
+# Or install cleanly with zero third-party Python dependencies
+pip install "git+https://github.com/skupriienko/trifecta-guard.git"
+```
+
+```json
+{
+  "mcpServers": {
+    "trifecta-guard": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/trifecta-guard.git", "trifecta-guard-mcp"]
+    },
+    "git-cortex": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/git-cortex.git", "git-cortex-mcp"]
+    }
+  }
+}
+```
+
+</details>
 
 ---
 
@@ -48,10 +87,15 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **[verbwire](https://github.com/skupriienko/verbwire)** | CPDLC Stdio Wire (`Apache-2.0`) | `v0.1.0` `85-95%` agent log compression via column-zero `@@TOKEN` frames, atomic SHA-256 CAS `SPILL`/`SLICE`, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[symlease](https://github.com/skupriienko/symlease)** | AST Symbol Leases (`Apache-2.0`) | `v0.1.0` zero-copy parallel agent editing (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL leases, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[grayck](https://github.com/skupriienko/grayck)** | Deontic Compiler (`Apache-2.0`) | `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier binary ROBDD prover (`<=64` vars), `@rule_contract` HD=1 flip-test verifier, Pure Safe Rust worker (`13.62x`) & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
+| **[trifecta-guard](https://github.com/skupriienko/trifecta-guard)** | Lethal-Trifecta AppSec (`Apache-2.0`) | `v0.1.0` static Denning lattice prover (`U & S & E == 0`), lexicographic Dinic min-cut, HMAC-SHA256 declassification, 6-stratum policy compiler (`L0..L5`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
+| **[idemp-wcet](https://github.com/skupriienko/idemp-wcet)** | Complexity & Retry Prover (`Apache-2.0`) | `v0.1.0` algebraic band-semigroup idempotence prover (`f(f(s)) = f(s)`), Thompson-NFA ReDoS/WCET Schmitt breaker, minimal pump witness, Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
+| **[exact-lens](https://github.com/skupriienko/exact-lens)** | Dimensional & Lens Prover (`Apache-2.0`) | `v0.1.0` exact `Z^8` SI dimensional & rational ring prover, bidirectional Galois schema migration verifier (`D(U(x), R(x)) = x`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
+| **[witness-parity](https://github.com/skupriienko/witness-parity)** | Py/Rust Bisimulation (`Apache-2.0`) | `v0.1.0` synchronous Python-vs-Safe-Rust Milner bisimulator (`16` traps + `ddmin`), `O(\|AST\|)` D-algorithm test-oracle observability verifier, Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
+| **[hermetic-atom](https://github.com/skupriienko/hermetic-atom)** | Hermetic & Crash-Only FS (`Apache-2.0`) | `v0.1.0` 7-coordinate hermetic `O(log N)` Merkle first-byte divergence bisector, crash-only POSIX `AtomicTxn` (`st_dev`, `fsync`, `os.replace`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
 
 ---
 
-### 9-Cluster Global Diamond Directory (`67` Public Research Prototypes + `38` OSS Core + `31` Business Gateways + `10` Heritage)
+### 9-Cluster Global Diamond Directory (`67` Public Research Prototypes + `43` OSS Core + `31` Business Gateways + `10` Heritage)
 
 > Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
 
@@ -80,7 +124,12 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 </details>
 
 <details>
-<summary><strong>Cluster 2 · Code Intelligence, AST Refactoring & Rust/FFI</strong> (14 repositories)</summary>
+<summary><strong>Cluster 2 · Code Intelligence, AST Refactoring & Rust/FFI</strong> (18 repositories)</summary>
+
+- **[exact-lens](https://github.com/skupriienko/exact-lens)**: `v0.1.0` exact `Z^8` SI dimensional & rational arithmetic prover + bidirectional Galois schema migration verifier (`D(U(x), R(x)) = x`), Pure Safe Rust worker & 7-tool MCP
+- **[idemp-wcet](https://github.com/skupriienko/idemp-wcet)**: `v0.1.0` algebraic retry idempotence prover (`f(f(s)) = f(s)`) & linear-time Thompson-NFA ReDoS/WCET Schmitt breaker, Pure Safe Rust worker & 7-tool MCP
+- **[witness-parity](https://github.com/skupriienko/witness-parity)**: `v0.1.0` differential Python-vs-Safe-Rust Milner bisimulation (`ddmin`) & `O(|AST|)` D-algorithm Boolean test-oracle sensitivity verifier, Pure Safe Rust worker & 7-tool MCP
+- **[hermetic-atom](https://github.com/skupriienko/hermetic-atom)**: `v0.1.0` 7-coordinate hermetic `O(log N)` Merkle first-byte divergence bisector & crash-only POSIX `AtomicTxn` (`st_dev`, `fsync`, `os.replace`), Pure Safe Rust worker & 7-tool MCP
 
 - **[symlease](https://github.com/skupriienko/symlease)**: `v0.1.0` zero-copy parallel agent editing via AST signature vs body hashes (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL & 6-tool MCP
 - **[amdahl-liebig](https://github.com/skupriienko/amdahl-liebig)**: Deterministic Amdahl/Gunther USL concurrency fitter, Liebig's Barrel bottleneck solver, Debye file heat & Critical-Period lock-in auditor + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
@@ -101,7 +150,9 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 </details>
 
 <details>
-<summary><strong>Cluster 3 · Test Reliability, Chaos, Security & Supply Chain</strong> (20 repositories)</summary>
+<summary><strong>Cluster 3 · Test Reliability, Chaos, Security & Supply Chain</strong> (21 repositories)</summary>
+
+- **[trifecta-guard](https://github.com/skupriienko/trifecta-guard)**: `v0.1.0` static Denning information-flow lattice prover (`U & S & E == 0`) with lexicographic Dinic minimum capability cuts and 6-stratum agent deontic policy compiler (`L0..L5`) + 7-tool MCP · [Live Lab](https://skupriienko.github.io/#tab-formal-verify)
 
 - **[percolate-sre](https://github.com/skupriienko/percolate-sre)**: Deterministic SplitMix64 percolation cascade simulator, Patient-Zero root-cause ranker, Weber-Fechner alert adapter & Le Chatelier load-shedder + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
 - **[undo-fix-gate](https://github.com/skupriienko/undo-fix-gate)**: `v1.0.0` deterministic undoable patch & fix verification gate with rollback invariants + MCP
@@ -272,7 +323,7 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **3. AI Protocols, RAG & Docs** | `MCP / A2A / WebMCP` · `Agentic RAG` (`llms.txt`, RFC 9727, ARD, `auth.md`) · `Docling / TableFormer / PyMuPDF / python-docx / lxml` · `SQLite FTS5` · `Knowledge Graphs` · `Ukrainian & Multilingual NLP` |
 | **4. Edge & Supply-Chain Sec** | `Cloudflare WAF` (60%+ scraper offload, mTLS, TLS 1.3) · `OWASP MCP03` · `Strict CSP / Trusted Types / SHA-384 SRI` · `systemd ProtectSystem=strict` · `CVE / Dependency Auditing` |
 | **5. Infra & Zero-Downtime** | `Linux` (`5+y`) · `macOS` (`5+y`) · `Nginx` · `KVM/QEMU` · `Blue-Green LTS migrations` (`RTO < 60s`) · `AWS S3` (Object Storage) · `Docker` · `GitHub Actions` (`4+y`, SHA-pinned CI) · `PostgreSQL / MariaDB / Redis / SQLite WAL` |
-| **6. QA, Vitals & SEO/AEO** | `pytest` (`4+y`) · `Ruff` · `mypy / Pyright` · `Classic TDD` · `AST Blast-Radius & Fuzzing` · `Core Web Vitals` (`Lighthouse 95–100`) · `Schema.org JSON-LD` |
+| **6. QA, Formal & SEO/AEO** | `pytest` (`4+y`) · `Ruff` · `mypy / Pyright` · `ROBDD / Denning Lattice / Dinic Min-Cut / Py↔Rust Bisimulation` · `Classic TDD` · `AST Fuzzing` · `Core Web Vitals` (`Lighthouse 95–100`) · `Schema.org JSON-LD` |
 
 ---
 
