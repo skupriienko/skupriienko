@@ -1,3 +1,5 @@
+# Serhii Kupriienko (`@skupriienko`)
+
 <div align="center">
   <a href="https://skupriienko.github.io/#ai-lab">
     <picture>
@@ -16,7 +18,7 @@
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-## Serhii Kupriienko (`@skupriienko`)
+## About Serhii Kupriienko (`@skupriienko`)
 
 **Software & Systems Engineer · Python & Pure Safe Rust · Cross-Platform Packaging · Deterministic AI Protocols & Edge Security**
 
@@ -49,7 +51,7 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 
 ---
 
-### 8-Cluster Global Diamond Directory (`67` Track-3 Research Prototypes + `38` OSS Core + `31` Business Gateways + `12` Heritage)
+### 9-Cluster Global Diamond Directory (`67` Public Research Prototypes + `38` OSS Core + `31` Business Gateways + `10` Heritage)
 
 > Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
 
