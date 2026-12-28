@@ -45,11 +45,11 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 | **[semver-gate](https://github.com/skupriienko/semver-gate)** | API & Wheel Gate (`MIT`) | `v1.0.4` AST API contract diff, PEP 562/561/770 wheel security, Classic TDD witness gate & 8-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[verbwire](https://github.com/skupriienko/verbwire)** | CPDLC Stdio Wire (`Apache-2.0`) | `v0.1.0` `85-95%` agent log compression via column-zero `@@TOKEN` frames, atomic SHA-256 CAS `SPILL`/`SLICE`, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 | **[symlease](https://github.com/skupriienko/symlease)** | AST Symbol Leases (`Apache-2.0`) | `v0.1.0` zero-copy parallel agent editing (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL leases, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[grayck](https://github.com/skupriienko/grayck)** | Deontic Compiler (`Apache-2.0`) | `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier 2-color ROBDD prover (`<=64` vars), `@bwc_contract` HD=1 flip-test verifier, Pure Safe Rust worker (`13.62x`) & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
+| **[grayck](https://github.com/skupriienko/grayck)** | Deontic Compiler (`Apache-2.0`) | `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier binary ROBDD prover (`<=64` vars), `@rule_contract` HD=1 flip-test verifier, Pure Safe Rust worker (`13.62x`) & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
 
 ---
 
-### 8-Cluster Global Diamond Directory (`67` Track-3 BWI Prototypes + `38` OSS Core + `31` Business Gateways + `12` Heritage)
+### 8-Cluster Global Diamond Directory (`67` Track-3 Research Prototypes + `38` OSS Core + `31` Business Gateways + `12` Heritage)
 
 > Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
 
@@ -128,7 +128,7 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 <details>
 <summary><strong>Cluster 4 · Spec-Driven Engineering, Governance & Harnesses</strong> (15 repositories)</summary>
 
-- **[grayck](https://github.com/skupriienko/grayck)**: `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier 2-color bitset/ROBDD prover (`<=64` vars), `@bwc_contract` HD=1 flip-test synthesizer, Pure Safe Rust worker & 6-tool MCP
+- **[grayck](https://github.com/skupriienko/grayck)**: `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier binary bitset/ROBDD prover (`<=64` vars), `@rule_contract` HD=1 flip-test synthesizer, Pure Safe Rust worker & 6-tool MCP
 - **[agent-ready](https://github.com/skupriienko/agent-ready)**: 12-pillar static CI/CD & live-URL scanner for AI agent web readiness, `llms.txt`, RFC 9727/9728, MCP server cards, A2A, WebMCP & Bot Auth + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
 - **[specdrift](https://github.com/skupriienko/specdrift)**: Deterministic AST-to-spec drift detector enforcing EARS/SDD contract parity across code & docs + MCP
 - **[context-cascade](https://github.com/skupriienko/context-cascade)**: 5-layer Cascade Context Mapping (`L0-L4`) token budget linter, KV-cache stability auditor, polarity conflict detector & progressive-disclosure optimizer + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
@@ -168,14 +168,14 @@ I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000
 </details>
 
 <details>
-<summary><strong>Cluster 6 · Strategy, Dialectics, BWI & Creative Synthesis</strong> (10 repositories)</summary>
+<summary><strong>Cluster 6 · Strategy, Dialectics & Creative Synthesis</strong> (10 repositories)</summary>
 
 - **[agudeza](https://github.com/skupriienko/agudeza)**: Koestler bisociation & Gracian Agudeza orthogonal-domain collision synthesizer
 - **[tetralemma](https://github.com/skupriienko/tetralemma)**: Catuskoti 4-quadrant tetralemma reframer & zero-based sunk-cost eviction gate
 - **[dialectica](https://github.com/skupriienko/dialectica)**: Hegelian synthesis, CBT distortion deconstructor & 3rd-person Illeism advisor
-- **[triz-crucible](https://github.com/skupriienko/triz-crucible)**: 39x39 Altshuller TRIZ contradiction matrix, 40 principles & Ideal Final Result compiler
+- **[tradeoff-crucible](https://github.com/skupriienko/tradeoff-crucible)**: 39x39 engineering contradiction matrix, 40 inventive principles & Ideal Final Result compiler
 - **[shadowcards](https://github.com/skupriienko/shadowcards)**: Adversarial shadow-assumption challenger, card-collision & role-inversion decks
-- **[bwi-council](https://github.com/skupriienko/bwi-council)**: Multi-archetype internal boardroom simulator, values compass & narrative alchemy
+- **[inner-council](https://github.com/skupriienko/inner-council)**: Multi-archetype internal boardroom simulator, values compass & narrative alchemy
 - **[kairos-oracle](https://github.com/skupriienko/kairos-oracle)**: Opportune-window irreversibility simulator & 300-maxim situational decision matrix
 - **[strategos](https://github.com/skupriienko/strategos)**: Force-concentration terrain allocator, 5-Dysfunctions health & Conway's-Law auditor
 - **[oceanradar](https://github.com/skupriienko/oceanradar)**: Blue-Ocean ERRC feature-overlap scanner, 1% negative-outlier sensor & Roche-limit split
