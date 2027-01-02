@@ -38,17 +38,17 @@
   </text>
 
   <text x="310" y="156" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#334155">
-    <tspan fill="#92400E" font-weight="700">1M+/mo</tspan> PyPI Downloads  ·  <tspan fill="#047857" font-weight="700">1M+/yr</tspan> Users  ·  <tspan fill="#0369A1" font-weight="700">533.70 ops/s</tspan> Rust NLP  ·  <tspan fill="#92400E" font-weight="700">~0.08 ms</tspan> MCP Security
+    <tspan fill="#92400E" font-weight="700">1M+/mo</tspan> PyPI  ·  <tspan fill="#047857" font-weight="700">161</tspan> Public Repos  ·  <tspan fill="#0369A1" font-weight="700">151 ★</tspan> Milestone  ·  <tspan fill="#92400E" font-weight="700">~0.08 ms</tspan> MCP Security
   </text>
 
   <line x1="310" y1="180" x2="1140" y2="180" stroke="#E2DFD7" stroke-width="1"/>
 
-  <rect x="310" y="200" width="388" height="42" rx="9" fill="#047857"/>
-  <text x="504" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#FFFFFF">
-    Interactive 22-Pkg AI Lab -> skupriienko.github.io
+  <rect x="310" y="200" width="430" height="42" rx="9" fill="#047857"/>
+  <text x="525" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">
+    23 AI Lab Workbenches + Pravopys-2026 -&gt; /lab/
   </text>
 
-  <text x="714" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#526075">
-    155 Repos · trifecta-guard · git-cortex · grayck
+  <text x="758" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#526075">
+    159 Tools + 2 Hub · 180d to 2027-07-01
   </text>
 </svg>

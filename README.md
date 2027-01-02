@@ -1,7 +1,7 @@
 # Serhii Kupriienko (`@skupriienko`)
 
 <div align="center">
-  <a href="https://skupriienko.github.io/#ai-lab">
+  <a href="https://skupriienko.github.io/lab/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -11,8 +11,9 @@
 </div>
 
 <p align="center">
-  <a href="https://skupriienko.github.io/#ai-lab"><img src="https://img.shields.io/badge/Interactive_AI_Lab-22_Engines-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab 22 Engines"></a>
-  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-155-0F172A?style=flat-square&logo=github&logoColor=white" alt="155 Public Repositories"></a>
+  <a href="https://skupriienko.github.io/lab/"><img src="https://img.shields.io/badge/AI_Lab-23_Workbenches_%2B_Pravopys-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive AI Lab: 23 Workbenches + Pravopys-2026"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-161_(159_Tools)-0F172A?style=flat-square&logo=github&logoColor=white" alt="161 Public Repositories (159 Tools + 2 Hub Repos)"></a>
+  <a href="https://github.com/skupriienko?tab=repositories"><img src="https://img.shields.io/badge/Community_Goal-151_%2F_10%2C000_%E2%98%85_(1.51%25)-B45309?style=flat-square&logo=github&logoColor=white" alt="Community Milestone: 151 / 10,000 stars (1.51%)"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/Zero_Dependencies-Python_%2B_Pure_Safe_Rust-1D4ED8?style=flat-square&logo=rust&logoColor=white" alt="Zero Dependencies"></a>
   <a href="https://skupriienko.github.io/"><img src="https://img.shields.io/badge/PyPI_SDK_Scale-1M%2B%2Fmo-92400E?style=flat-square&logo=pypi&logoColor=white" alt="1M+/mo PyPI Downloads"></a>
   <a href="https://www.linkedin.com/in/serhii-kupriienko/"><img src="https://img.shields.io/badge/LinkedIn-Serhii_Kupriienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -22,12 +23,14 @@
 
 **Software & Systems Engineer · Python & Pure Safe Rust · Cross-Platform Packaging · Deterministic AI Protocols & Edge Security**
 
-I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **155 public repositories** (**153** cataloged zero-dependency tools + 2 Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces and a **22-Engine Interactive AI Lab**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
+I scale Python SDKs to **1,000,000+ monthly PyPI downloads**, harden **1,000,000+ annual-user platforms** (**60%+** scraper traffic offloaded at Cloudflare WAF), and ship **161 public repositories** (**159** cataloged zero-dependency tools + **2** Hub repos) in **Python & Pure Safe Rust (`#![forbid(unsafe_code)]`)** with CLI + Stdio MCP interfaces, **23 Interactive AI Lab workbenches**, and **[Pravopys-2026](https://skupriienko.github.io/pravopys/)**. Former **History PhD** (`185+` academic citations, `1,480+` research followers) applying forensic primary-source rigor to dependency graphs, binary ABI stability, and deterministic agent infrastructure.
 
--> **Explore the Interactive AI Lab (zero signup, runs in browser):** [skupriienko.github.io/#ai-lab](https://skupriienko.github.io/#ai-lab)
+> **Community Milestone:** `151 / 10,000 ★ (1.51%)` · **`180` Days Remaining to July 1, 2027** — if any zero-dependency tool saves you a CI outage or audit cycle, starring the repo helps push open deterministic engineering forward.
+
+-> **Explore the Interactive AI Lab (zero signup, runs in browser):** [skupriienko.github.io/lab/](https://skupriienko.github.io/lab/) · **Ukrainian Orthography 2026:** [skupriienko.github.io/pravopys/](https://skupriienko.github.io/pravopys/)
 
 <div align="center">
-  <a href="https://skupriienko.github.io/#tab-formal-verify">
+  <a href="https://skupriienko.github.io/lab/formal-verify/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
@@ -57,7 +60,7 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
     },
     "git-cortex": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/skupriienko/git-cortex.git", "git-cortex-mcp"]
+      "args": ["--from", "git+https://github.com/skupriienko/git-cortex.git", "git-cortex", "mcp"]
     }
   }
 }
@@ -71,41 +74,44 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 
 | Project | Focus | Scale & Architecture | Live Lab |
 | :--- | :--- | :--- | :--- |
-| **[pause-effect](https://github.com/skupriienko/pause-effect)** | Zero-GPU Sparse NLP (`MIT`) | `v2.0.5` scans `2%–8%` pause-anchored tokens at **533.70 ops/sec** (`3.74x` Rust `cdylib`) + 8k context skeletonizer | [Try Live](https://skupriienko.github.io/#ai-lab) |
-| **[mcp-spendguard](https://github.com/skupriienko/mcp-spendguard)** | L7 MCP Security (`Apache-2.0`) | `v1.0.3` **~0.08 ms/call** STDIO sanitizer, `SHA-256` `mcp-lock.json` pinning, OWASP MCP03 scan & 3-strike breaker | [Try Live](https://skupriienko.github.io/#ai-lab) |
-| **[qloom](https://github.com/skupriienko/qloom)** | Agent State & Waves (`MIT`) | `v2.0.5` `QLOOM/2.0` 6-plane algebraic state (`@charter..@pulse`), `L4->L0` compaction, Bernstein R/W waves | [Try Live](https://skupriienko.github.io/#ai-lab) |
-| **[quipu](https://github.com/skupriienko/quipu)** | Tabular Data & Seals (`MIT`) | `v2.1.3` `QUIPU/2.1` OpenAPI 3.1 / JSON Schema 2020-12 aligned lossless JSON bijection, typed `@table` grids, double-entry math (`^sum`, `^net`), `SHA-256` seals | [Try Live](https://skupriienko.github.io/#ai-lab) |
-| **[git-cortex](https://github.com/skupriienko/git-cortex)** | Cognitive Memory (`MIT`) | `v1.0.1` zero-dep Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & focus router, Pure Safe Rust `#![forbid(unsafe_code)]`, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`), 19-tool MCP | [Try Live](https://skupriienko.github.io/#tab-git-cortex) |
-| **[pulse-spine](https://github.com/skupriienko/pulse-spine)** | WAL Event Spine (`MIT`) | `v1.0.1` pure-Python stdlib zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext JSONL lifecycle | [Try Live](https://skupriienko.github.io/#tab-pulse-spine) |
-| **[eloquence-engine](https://github.com/skupriienko/eloquence-engine)** | Rhetoric & Prose (`MIT`) | `v2.5.2` Python + Rust `cdylib` prose auditor, context-gated `ASD-STE100`, 7-Law Rhetorical FSM & 11-tool MCP | [Try Live](https://skupriienko.github.io/#tab-eloquence) |
-| **[rationale-engine](https://github.com/skupriienko/rationale-engine)** | First-Principles 5-Layer (`MIT`) | `v2.0.5` Python + Pure Safe Rust decision auditor (`Generic`, `SE`, `AI/ML`), 8-audience rigor advisor, MCDA & 12-tool MCP | [Try Live](https://skupriienko.github.io/#tab-rationale) |
-| **[roster-engine](https://github.com/skupriienko/roster-engine)** | Roster Governance (`Apache-2.0`) | `v1.1.3` Python + Pure Safe Rust 10-echelon registry, BM25 routing, Bernstein waves, Risk-Door arbiter & 12-tool MCP | [Try Live](https://skupriienko.github.io/#tab-roster) |
-| **[rostra](https://github.com/skupriienko/rostra)** | Dialectical Arena (`Apache-2.0`) | `v1.2.2` multi-agent debate protocol, Dung AF grounded solver, 164-entry 8-tradition catalog & 9-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[taxis](https://github.com/skupriienko/taxis)** | Subagent Taxonomy (`Apache-2.0`) | `v1.0.4` 28-role cognitive taxonomy, Rezaei BWM capability weighting, Bernstein verification & 8-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[siglum](https://github.com/skupriienko/siglum)** | OKF v0.3 Validator (`Apache-2.0`) | `v0.1.3` trust-tier provenance (`I204`), URI/path escape guard (`E301`), lifecycle conflict solver & Stdio MCP | [Overview](https://skupriienko.github.io/) |
-| **[semver-gate](https://github.com/skupriienko/semver-gate)** | API & Wheel Gate (`MIT`) | `v1.0.4` AST API contract diff, PEP 562/561/770 wheel security, Classic TDD witness gate & 8-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[verbwire](https://github.com/skupriienko/verbwire)** | CPDLC Stdio Wire (`Apache-2.0`) | `v0.1.0` `85-95%` agent log compression via column-zero `@@TOKEN` frames, atomic SHA-256 CAS `SPILL`/`SLICE`, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[symlease](https://github.com/skupriienko/symlease)** | AST Symbol Leases (`Apache-2.0`) | `v0.1.0` zero-copy parallel agent editing (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL leases, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[grayck](https://github.com/skupriienko/grayck)** | Deontic Compiler (`Apache-2.0`) | `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier binary ROBDD prover (`<=64` vars), `@rule_contract` HD=1 flip-test verifier, Pure Safe Rust worker (`13.62x`) & 6-tool MCP | [Overview](https://skupriienko.github.io/) |
-| **[trifecta-guard](https://github.com/skupriienko/trifecta-guard)** | Lethal-Trifecta AppSec (`Apache-2.0`) | `v0.1.0` static Denning lattice prover (`U & S & E == 0`), lexicographic Dinic min-cut, HMAC-SHA256 declassification, 6-stratum policy compiler (`L0..L5`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
-| **[idemp-wcet](https://github.com/skupriienko/idemp-wcet)** | Complexity & Retry Prover (`Apache-2.0`) | `v0.1.0` algebraic band-semigroup idempotence prover (`f(f(s)) = f(s)`), Thompson-NFA ReDoS/WCET Schmitt breaker, minimal pump witness, Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
-| **[exact-lens](https://github.com/skupriienko/exact-lens)** | Dimensional & Lens Prover (`Apache-2.0`) | `v0.1.0` exact `Z^8` SI dimensional & rational ring prover, bidirectional Galois schema migration verifier (`D(U(x), R(x)) = x`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
-| **[witness-parity](https://github.com/skupriienko/witness-parity)** | Py/Rust Bisimulation (`Apache-2.0`) | `v0.1.0` synchronous Python-vs-Safe-Rust Milner bisimulator (`16` traps + `ddmin`), `O(\|AST\|)` D-algorithm test-oracle observability verifier, Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
-| **[hermetic-atom](https://github.com/skupriienko/hermetic-atom)** | Hermetic & Crash-Only FS (`Apache-2.0`) | `v0.1.0` 7-coordinate hermetic `O(log N)` Merkle first-byte divergence bisector, crash-only POSIX `AtomicTxn` (`st_dev`, `fsync`, `os.replace`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/#tab-formal-verify) |
+| **[pause-effect](https://github.com/skupriienko/pause-effect)** | Zero-GPU Sparse NLP (`Apache-2.0`) | `v2.0.5` scans `2%–8%` pause-anchored tokens at **533.70 ops/sec** (`3.74x` Rust `cdylib`) + 8k context skeletonizer | [Try Live](https://skupriienko.github.io/lab/pause-effect/) |
+| **[mcp-spendguard](https://github.com/skupriienko/mcp-spendguard)** | L7 MCP Security (`Apache-2.0`) | `v1.0.3` **~0.08 ms/call** STDIO sanitizer, `SHA-256` `mcp-lock.json` pinning, OWASP MCP03 scan & 3-strike breaker | [Try Live](https://skupriienko.github.io/lab/mcp-spendguard/) |
+| **[qloom](https://github.com/skupriienko/qloom)** | Agent State & Waves (`Apache-2.0`) | `v2.0.5` `QLOOM/2.0` 6-plane algebraic state (`@charter..@pulse`), `L4->L0` compaction, Bernstein R/W waves, `qloom-rs` Pure Safe Rust core | [Try Live](https://skupriienko.github.io/lab/qloom/) |
+| **[quipu](https://github.com/skupriienko/quipu)** | Tabular Data & Seals (`Apache-2.0`) | `v2.1.3` `QUIPU/2.1` OpenAPI 3.1 / JSON Schema 2020-12 aligned lossless JSON bijection, typed `@table` grids, double-entry math (`^sum`, `^net`), `SHA-256` seals, `quipu-rs` Pure Safe Rust core | [Try Live](https://skupriienko.github.io/lab/quipu/) |
+| **[git-cortex](https://github.com/skupriienko/git-cortex)** | Cognitive Memory (`MIT`) | `v1.1.0` zero-dep Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & focus router, Pure Safe Rust `#![forbid(unsafe_code)]`, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`), 19-tool MCP | [Try Live](https://skupriienko.github.io/lab/git-cortex/) |
+| **[pulse-spine](https://github.com/skupriienko/pulse-spine)** | WAL Event Spine (`Apache-2.0`) | `v1.0.1` pure-Python stdlib zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext JSONL lifecycle | [Try Live](https://skupriienko.github.io/lab/pulse-spine/) |
+| **[eloquence-engine](https://github.com/skupriienko/eloquence-engine)** | Rhetoric & Prose (`Apache-2.0`) | `v2.5.2` Python + Rust `cdylib` prose auditor, context-gated `ASD-STE100`, 7-Law Rhetorical FSM & 11-tool MCP | [Try Live](https://skupriienko.github.io/lab/eloquence-engine/) |
+| **[rationale-engine](https://github.com/skupriienko/rationale-engine)** | First-Principles 5-Layer (`Apache-2.0`) | `v2.0.5` Python + Pure Safe Rust decision auditor (`Generic`, `SE`, `AI/ML`), 8-audience rigor advisor, MCDA & 12-tool MCP | [Try Live](https://skupriienko.github.io/lab/rationale-engine/) |
+| **[roster-engine](https://github.com/skupriienko/roster-engine)** | Roster Governance (`Apache-2.0`) | `v1.1.3` Python + Pure Safe Rust 10-echelon registry, BM25 routing, Bernstein waves, Risk-Door arbiter & 12-tool MCP | [Try Live](https://skupriienko.github.io/lab/roster-engine/) |
+| **[rostra](https://github.com/skupriienko/rostra)** | Dialectical Arena (`Apache-2.0`) | `v1.2.2` multi-agent debate protocol, Dung AF grounded solver, 164-entry 8-tradition catalog & 9-tool MCP | [Overview](https://skupriienko.github.io/lab/rostra/) |
+| **[taxis](https://github.com/skupriienko/taxis)** | Subagent Taxonomy (`Apache-2.0`) | `v1.0.4` 28-role cognitive taxonomy, Rezaei BWM capability weighting, Bernstein verification & 8-tool MCP | [Overview](https://skupriienko.github.io/lab/taxis/) |
+| **[siglum](https://github.com/skupriienko/siglum)** | OKF v0.3 Validator (`Apache-2.0`) | `v0.1.3` trust-tier provenance (`I204`), URI/path escape guard (`E301`), lifecycle conflict solver & Stdio MCP | [Overview](https://skupriienko.github.io/lab/siglum/) |
+| **[semver-gate](https://github.com/skupriienko/semver-gate)** | API & Wheel Gate (`Apache-2.0`) | `v1.0.4` AST API contract diff, PEP 562/561/770 wheel security, Classic TDD witness gate & 8-tool MCP | [Overview](https://skupriienko.github.io/lab/) |
+| **[verbwire](https://github.com/skupriienko/verbwire)** | CPDLC Stdio Wire (`Apache-2.0`) | `v0.1.0` `85-95%` agent log compression via column-zero `@@TOKEN` frames, atomic SHA-256 CAS `SPILL`/`SLICE`, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/lab/) |
+| **[symlease](https://github.com/skupriienko/symlease)** | AST Symbol Leases (`Apache-2.0`) | `v0.1.0` zero-copy parallel agent editing (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL leases, Pure Safe Rust worker & 6-tool MCP | [Overview](https://skupriienko.github.io/lab/) |
+| **[grayck](https://github.com/skupriienko/grayck)** | Deontic Compiler (`Apache-2.0`) | `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier binary ROBDD prover (`<=64` vars), `@rule_contract` HD=1 flip-test verifier, Pure Safe Rust worker (`13.62x`) & 6-tool MCP | [Overview](https://skupriienko.github.io/lab/) |
+| **[trifecta-guard](https://github.com/skupriienko/trifecta-guard)** | Lethal-Trifecta AppSec (`Apache-2.0`) | `v0.1.0` static Denning lattice prover (`U & S & E == 0`), lexicographic Dinic min-cut, HMAC-SHA256 declassification, 6-stratum policy compiler (`L0..L5`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/lab/formal-verify/) |
+| **[idemp-wcet](https://github.com/skupriienko/idemp-wcet)** | Complexity & Retry Prover (`Apache-2.0`) | `v0.1.0` algebraic band-semigroup idempotence prover (`f(f(s)) = f(s)`), Thompson-NFA ReDoS/WCET Schmitt breaker, minimal pump witness, Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/lab/formal-verify/) |
+| **[exact-lens](https://github.com/skupriienko/exact-lens)** | Dimensional & Lens Prover (`Apache-2.0`) | `v0.1.0` exact `Z^8` SI dimensional & rational ring prover, bidirectional Galois schema migration verifier (`D(U(x), R(x)) = x`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/lab/formal-verify/) |
+| **[witness-parity](https://github.com/skupriienko/witness-parity)** | Py/Rust Bisimulation (`Apache-2.0`) | `v0.1.0` synchronous Python-vs-Safe-Rust Milner bisimulator (`16` traps + `ddmin`), `O(\|AST\|)` D-algorithm test-oracle observability verifier, Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/lab/formal-verify/) |
+| **[hermetic-atom](https://github.com/skupriienko/hermetic-atom)** | Hermetic & Crash-Only FS (`Apache-2.0`) | `v0.1.0` 7-coordinate hermetic `O(log N)` Merkle first-byte divergence bisector, crash-only POSIX `AtomicTxn` (`st_dev`, `fsync`, `os.replace`), Pure Safe Rust worker & 7-tool MCP | [Try Live](https://skupriienko.github.io/lab/formal-verify/) |
+| **[pravopys](https://github.com/skupriienko/pravopys)** | Ukrainian Orthography 2026 (`Apache-2.0`) | `§§ 1-168` Ruff-inspired linter, formatter, LSP & 12-tool MCP | [Try Live](https://skupriienko.github.io/pravopys/) |
 
 ---
 
-### 9-Cluster Global Diamond Directory (`67` Public Research Prototypes + `43` OSS Core + `31` Business Gateways + `10` Heritage)
+### 9-Cluster Global Diamond Directory (`67` Public Research Prototypes + `51` OSS Core + `31` Business Gateways + `10` Heritage = `159` Tools)
 
-> Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io](https://github.com/skupriienko/skupriienko.github.io)).
+> Every repository below ships with zero external Python runtime dependencies (`dependencies = []`), deterministic CLI + JSON output, and Stdio MCP support across the engineering suite (interactive showcase at [skupriienko.github.io/lab/](https://skupriienko.github.io/lab/)).
 
 <details>
-<summary><strong>Cluster 1 · Multi-Agent Orchestration, Protocols & Consensus</strong> (18 repositories)</summary>
+<summary><strong>Cluster 1 · Multi-Agent Orchestration, Protocols & Consensus</strong> (19 repositories)</summary>
+
+- **[skill-chaining](https://github.com/skupriienko/skill-chaining)**: `v0.1.0` autonomous multi-skill DAG and StateFuzz FSM orchestrator for large AI agent skill libraries (`200+` `SKILL.md` modules) with `Generator!=Critic` verification, Pure Safe Rust graph/FSM core & `skill-chain-mcp`
 
 - **[verbwire](https://github.com/skupriienko/verbwire)**: `v0.1.0` column-zero `@@TOKEN` CPDLC stdio wire protocol, atomic SHA-256 CAS `SPILL`/`SLICE` (`85-95%` token savings), Pure Safe Rust worker & 6-tool MCP
 - **[qloom](https://github.com/skupriienko/qloom)**: `v2.0.5` QLOOM/2.0 6-plane algebraic agent state, Bernstein R/W waves & provenance + MCP
 - **[quipu](https://github.com/skupriienko/quipu)**: `v2.1.3` QUIPU/2.1 lossless columnar tabular format, double-entry math & SHA-256 seals + MCP
-- **[git-cortex](https://github.com/skupriienko/git-cortex)**: `v1.0.1` zero-dep Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & focus router, Pure Safe Rust `#![forbid(unsafe_code)]`, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`) & 19-tool MCP
+- **[git-cortex](https://github.com/skupriienko/git-cortex)**: `v1.1.0` zero-dep Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & focus router, Pure Safe Rust `#![forbid(unsafe_code)]`, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`) & 19-tool MCP
 - **[pulse-spine](https://github.com/skupriienko/pulse-spine)**: `v1.0.1` pure-Python stdlib zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext JSONL lifecycle + MCP
 - **[monosteer](https://github.com/skupriienko/monosteer)**: Sparse-feature concept steering, sycophancy suppressor, MDL via-negativa diff gate & Gram-Schmidt orthogonalizer + MCP
 - **[operad-capsule](https://github.com/skupriienko/operad-capsule)**: Cryptographic operadic pipeline composition, salted-leaf Merkle redaction & Winternitz PQ signatures + MCP
@@ -124,7 +130,9 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 </details>
 
 <details>
-<summary><strong>Cluster 2 · Code Intelligence, AST Refactoring & Rust/FFI</strong> (18 repositories)</summary>
+<summary><strong>Cluster 2 · Code Intelligence, AST Refactoring & Rust/FFI</strong> (19 repositories)</summary>
+
+- **[code-probatio](https://github.com/skupriienko/code-probatio)**: `v0.1.0` software-verification epistemology prover: weakest-precondition & Curry-Howard AST proof-certificate verifier, Deborah Mayo post-data severe mutation-power prover & 5-rung epistemic escalation gate, Pure Safe Rust worker & MCP · [Live Lab](https://skupriienko.github.io/lab/probatio/)
 
 - **[exact-lens](https://github.com/skupriienko/exact-lens)**: `v0.1.0` exact `Z^8` SI dimensional & rational arithmetic prover + bidirectional Galois schema migration verifier (`D(U(x), R(x)) = x`), Pure Safe Rust worker & 7-tool MCP
 - **[idemp-wcet](https://github.com/skupriienko/idemp-wcet)**: `v0.1.0` algebraic retry idempotence prover (`f(f(s)) = f(s)`) & linear-time Thompson-NFA ReDoS/WCET Schmitt breaker, Pure Safe Rust worker & 7-tool MCP
@@ -132,7 +140,7 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 - **[hermetic-atom](https://github.com/skupriienko/hermetic-atom)**: `v0.1.0` 7-coordinate hermetic `O(log N)` Merkle first-byte divergence bisector & crash-only POSIX `AtomicTxn` (`st_dev`, `fsync`, `os.replace`), Pure Safe Rust worker & 7-tool MCP
 
 - **[symlease](https://github.com/skupriienko/symlease)**: `v0.1.0` zero-copy parallel agent editing via AST signature vs body hashes (`BODY_ONLY_PARALLEL`), Cahill SSI `rw`-cycle blocking, SQLite-WAL & 6-tool MCP
-- **[amdahl-liebig](https://github.com/skupriienko/amdahl-liebig)**: Deterministic Amdahl/Gunther USL concurrency fitter, Liebig's Barrel bottleneck solver, Debye file heat & Critical-Period lock-in auditor + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
+- **[amdahl-liebig](https://github.com/skupriienko/amdahl-liebig)**: Deterministic Amdahl/Gunther USL concurrency fitter, Liebig's Barrel bottleneck solver, Debye file heat & Critical-Period lock-in auditor + MCP · [Live Lab](https://skupriienko.github.io/lab/)
 - **[smt-cad](https://github.com/skupriienko/smt-cad)**: Deterministic SMT parametric geometry, compliant flexure synthesis, G-code envelope verification & Kalman residual calibration + MCP
 
 - **[code-graph](https://github.com/skupriienko/code-graph)**: Lexical-scope Python AST call-graph & refactoring blast-radius analyzer
@@ -150,14 +158,17 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 </details>
 
 <details>
-<summary><strong>Cluster 3 · Test Reliability, Chaos, Security & Supply Chain</strong> (21 repositories)</summary>
+<summary><strong>Cluster 3 · Test Reliability, Chaos, Security & Supply Chain</strong> (24 repositories)</summary>
 
-- **[trifecta-guard](https://github.com/skupriienko/trifecta-guard)**: `v0.1.0` static Denning information-flow lattice prover (`U & S & E == 0`) with lexicographic Dinic minimum capability cuts and 6-stratum agent deontic policy compiler (`L0..L5`) + 7-tool MCP · [Live Lab](https://skupriienko.github.io/#tab-formal-verify)
+- **[pkg-probatio](https://github.com/skupriienko/pkg-probatio)**: `v0.3.0` universal polyglot package-building prover with Conda-build support and 15 static provers (recipe Galois MUS, archive relocation/symbol closure, CI log autopsy, RPATH lattice, free-threaded ABI, CEP-13 parity), Pure Safe Rust worker & MCP · [Live Lab](https://skupriienko.github.io/lab/probatio/)
+- **[fault-trairupya](https://github.com/skupriienko/fault-trairupya)**: `v0.1.0` deductive debugging & CI prover: Dharmakirti Trairupya necessary-sign fault localization, Belnap-Dunn 4-valued flaky-CI bilattice & AI-patch double-run provenance cut verifier, Pure Safe Rust worker & MCP · [Live Lab](https://skupriienko.github.io/lab/probatio/)
+- **[custody-taint](https://github.com/skupriienko/custody-taint)**: `v0.1.0` evidentiary provenance prover: exclusionary taint dominator/min-cut analyzer, C2PA-style media edit-DAG tamper-window verifier & Menger vertex-disjoint independent corroboration engine, Pure Safe Rust worker & MCP · [Live Lab](https://skupriienko.github.io/lab/probatio/)
+- **[trifecta-guard](https://github.com/skupriienko/trifecta-guard)**: `v0.1.0` static Denning information-flow lattice prover (`U & S & E == 0`) with lexicographic Dinic minimum capability cuts and 6-stratum agent deontic policy compiler (`L0..L5`) + 7-tool MCP · [Live Lab](https://skupriienko.github.io/lab/formal-verify/)
 
-- **[percolate-sre](https://github.com/skupriienko/percolate-sre)**: Deterministic SplitMix64 percolation cascade simulator, Patient-Zero root-cause ranker, Weber-Fechner alert adapter & Le Chatelier load-shedder + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
+- **[percolate-sre](https://github.com/skupriienko/percolate-sre)**: Deterministic SplitMix64 percolation cascade simulator, Patient-Zero root-cause ranker, Weber-Fechner alert adapter & Le Chatelier load-shedder + MCP · [Live Lab](https://skupriienko.github.io/lab/)
 - **[undo-fix-gate](https://github.com/skupriienko/undo-fix-gate)**: `v1.0.0` deterministic undoable patch & fix verification gate with rollback invariants + MCP
-- **[meter-guard](https://github.com/skupriienko/meter-guard)**: Deterministic token/cost metering & budget-cap guard for MCP and agentic pipelines + MCP
-- **[otel-breaker](https://github.com/skupriienko/otel-breaker)**: OpenTelemetry trace-budget & error-rate circuit breaker for distributed agent workflows + MCP
+- **[meter-guard](https://github.com/skupriienko/meter-guard)**: Deterministic token/cost metering & budget-cap guard for MCP and agentic pipelines (CLI)
+- **[otel-breaker](https://github.com/skupriienko/otel-breaker)**: OpenTelemetry trace-budget & error-rate circuit breaker for distributed agent workflows (CLI)
 
 - **[mcp-spendguard](https://github.com/skupriienko/mcp-spendguard)**: `v1.0.3` L7 STDIO MCP sanitizer (~0.08 ms/call), SHA-256 lockfile pinning & 3-strike breaker
 - **[skill-scanner](https://github.com/skupriienko/skill-scanner)**: Static security & multiline prompt-injection scanner for AI agent skills
@@ -182,9 +193,9 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 <summary><strong>Cluster 4 · Spec-Driven Engineering, Governance & Harnesses</strong> (15 repositories)</summary>
 
 - **[grayck](https://github.com/skupriienko/grayck)**: `v0.1.0` zero-gray deontic interlingua compiler (`P(P(x))=P(x)`), dual-tier binary bitset/ROBDD prover (`<=64` vars), `@rule_contract` HD=1 flip-test synthesizer, Pure Safe Rust worker & 6-tool MCP
-- **[agent-ready](https://github.com/skupriienko/agent-ready)**: 12-pillar static CI/CD & live-URL scanner for AI agent web readiness, `llms.txt`, RFC 9727/9728, MCP server cards, A2A, WebMCP & Bot Auth + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
-- **[specdrift](https://github.com/skupriienko/specdrift)**: Deterministic AST-to-spec drift detector enforcing EARS/SDD contract parity across code & docs + MCP
-- **[context-cascade](https://github.com/skupriienko/context-cascade)**: 5-layer Cascade Context Mapping (`L0-L4`) token budget linter, KV-cache stability auditor, polarity conflict detector & progressive-disclosure optimizer + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
+- **[agent-ready](https://github.com/skupriienko/agent-ready)**: 12-pillar static CI/CD & live-URL scanner for AI agent web readiness, `llms.txt`, RFC 9727/9728, MCP server cards, A2A, WebMCP & Bot Auth + MCP · [Live Lab](https://skupriienko.github.io/lab/)
+- **[specdrift](https://github.com/skupriienko/specdrift)**: Deterministic AST-to-spec drift detector enforcing EARS/SDD contract parity across code & docs (CLI)
+- **[context-cascade](https://github.com/skupriienko/context-cascade)**: 5-layer Cascade Context Mapping (`L0-L4`) token budget linter, KV-cache stability auditor, polarity conflict detector & progressive-disclosure optimizer + MCP · [Live Lab](https://skupriienko.github.io/lab/)
 
 - **[agent-sdlc](https://github.com/skupriienko/agent-sdlc)**: 6-phase spec-driven artifact workflow engine (intent->spec->plan->tasks->tests->receipt)
 - **[metaharness](https://github.com/skupriienko/metaharness)**: Level-2 recursive meta-harness auditing skill sizes, rule budgets & 8k hooks
@@ -201,14 +212,16 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 </details>
 
 <details>
-<summary><strong>Cluster 5 · Rhetoric, Writing, Linguistics & Knowledge Integrity</strong> (13 repositories)</summary>
+<summary><strong>Cluster 5 · Rhetoric, Writing, Linguistics & Knowledge Integrity</strong> (14 repositories)</summary>
 
-- **[contra-lex](https://github.com/skupriienko/contra-lex)**: Contra Proferentem contract asymmetry scorer, cross-team Semantic Chirality detector, Zipf-Mandelbrot profiler & RFC Abilene-paradox consensus auditor + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
+- **[stemma-evid](https://github.com/skupriienko/stemma-evid)**: `v0.1.0` textual provenance prover: Aikhenvald/Murray multi-hop hearsay-laundering detector, Lingens fact-vs-opinion & Onus-Probandi partitioner, Lachmann stemma + Sparse-Merkle citation codec, Pure Safe Rust worker & MCP · [Live Lab](https://skupriienko.github.io/lab/probatio/)
+
+- **[contra-lex](https://github.com/skupriienko/contra-lex)**: Contra Proferentem contract asymmetry scorer, cross-team Semantic Chirality detector, Zipf-Mandelbrot profiler & RFC Abilene-paradox consensus auditor + MCP · [Live Lab](https://skupriienko.github.io/lab/)
 
 - **[pause-effect](https://github.com/skupriienko/pause-effect)**: `v2.0.5` zero-GPU sparse prosodic topic extractor (533+ ops/sec), 8k skeletonizer & MCP
 - **[eloquence-engine](https://github.com/skupriienko/eloquence-engine)**: `v2.5.2` classical rhetoric, cadence, euphony, context-gated ASD-STE100 & 11-tool MCP
 - **[ste-writer](https://github.com/skupriienko/ste-writer)**: ASD-STE100 Issue 9 & anti-AI fluff writing linter for deterministic specs
-- **[pravopys](https://github.com/skupriienko/pravopys)**: Ukrainian Orthography 2026 (§§ 1-168) Ruff-inspired linter, formatter, LSP & 12-tool MCP
+- **[pravopys](https://github.com/skupriienko/pravopys)**: Ukrainian Orthography 2026 (§§ 1-168) Ruff-inspired linter, formatter, LSP & 12-tool MCP · [Live Lab](https://skupriienko.github.io/pravopys/)
 - **[intentcodec](https://github.com/skupriienko/intentcodec)**: Fillmore case-grammar semantic-frame codec & de re / de dicto entity binding verifier
 - **[gardenpath](https://github.com/skupriienko/gardenpath)**: SQ3R structural map, Sapir-Whorf agency lexicon & Garden-Path ambiguity linter
 - **[stylometry](https://github.com/skupriienko/stylometry)**: Authorial stylometric fingerprint, AI-slop divergence verifier & foresight trees
@@ -237,9 +250,11 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 </details>
 
 <details>
-<summary><strong>Cluster 7 · Quantitative Risk, Cohort Analytics & Org Dynamics</strong> (9 repositories)</summary>
+<summary><strong>Cluster 7 · Quantitative Risk, Cohort Analytics & Org Dynamics</strong> (10 repositories)</summary>
 
-- **[keystone-org](https://github.com/skupriienko/keystone-org)**: Paine ecological keystone trophic-cascade simulator, Granovetter weak-tie bridge finder, Shannon/KL entropy delegation & Ricardo opportunity-cost allocator + MCP · [Live Lab](https://skupriienko.github.io/#ai-lab)
+- **[savi-evalue](https://github.com/skupriienko/savi-evalue)**: `v0.1.0` exact-rational scientific inference engine: anytime-valid Ville supermartingale & e-BH monitor, VanderWeele-Ding confounding E-value + mechanistic gate & Popperian TOST kill-tripwire compiler, Pure Safe Rust worker & MCP · [Live Lab](https://skupriienko.github.io/lab/probatio/)
+
+- **[keystone-org](https://github.com/skupriienko/keystone-org)**: Paine ecological keystone trophic-cascade simulator, Granovetter weak-tie bridge finder, Shannon/KL entropy delegation & Ricardo opportunity-cost allocator + MCP · [Live Lab](https://skupriienko.github.io/lab/)
 - **[causal-do](https://github.com/skupriienko/causal-do)**: Interventional causal twin & counterfactual incident attribution engine with Pure Safe Rust graph core, do-calculus, d-separation & Shapley attribution + MCP
 
 - **[fattail-sim](https://github.com/skupriienko/fattail-sim)**: Deterministic Pareto/Cauchy Monte-Carlo VaR/CVaR & Roche-limit stress simulator
@@ -283,7 +298,9 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 </details>
 
 <details>
-<summary><strong>Cluster 9 · Regulatory, FinOps &amp; Enterprise Compliance Gateways</strong> (24 repositories)</summary>
+<summary><strong>Cluster 9 · Regulatory, FinOps &amp; Enterprise Compliance Gateways</strong> (25 repositories)</summary>
+
+- **[qualitas](https://github.com/skupriienko/qualitas)**: `v0.3.0` industrial & IT quality management, standardization, certification and flow engineering engine (SPC, FMEA/8D, ISO 9001 readiness, DORA/SRE/Little's Law), Pure Safe Rust worker & MCP
 
 - **[battery-dpp](https://github.com/skupriienko/battery-dpp)**: Prevent EU Battery Regulation (2023/1542) market-access blocks. Validates Digital Product Passport JSON-LD, GS1 Digital Link QR...
 - **[cbpr-gate](https://github.com/skupriienko/cbpr-gate)**: Stop cross-border wire repairs and SEPA Verification-of-Payee failures before settlement. Validates CBPR+ pacs.008/pain.001 structured...
@@ -328,6 +345,8 @@ pip install "git+https://github.com/skupriienko/trifecta-guard.git"
 ---
 
 <p align="center">
-  <strong>Full Showcase & Interactive Lab:</strong> <a href="https://skupriienko.github.io/">skupriienko.github.io</a> &nbsp;·&nbsp; <strong>GitHub:</strong> <a href="https://github.com/skupriienko">Serhii Kupriienko (@skupriienko)</a> &nbsp;·&nbsp;
-  <strong>Connect:</strong> <a href="https://www.linkedin.com/in/serhii-kupriienko/">LinkedIn</a>
+  <strong>Full Showcase &amp; Interactive Lab:</strong> <a href="https://skupriienko.github.io/lab/">skupriienko.github.io/lab/</a> &nbsp;·&nbsp; <strong>Pravopys-2026:</strong> <a href="https://skupriienko.github.io/pravopys/">/pravopys/</a> &nbsp;·&nbsp; <strong>GitHub:</strong> <a href="https://github.com/skupriienko">Serhii Kupriienko (@skupriienko)</a> &nbsp;·&nbsp; <strong>Connect:</strong> <a href="https://www.linkedin.com/in/serhii-kupriienko/">LinkedIn</a>
+</p>
+<p align="center">
+  <sub>Separate public ecosystem: <a href="https://github.com/toqkor">toqkor</a> (<code>tqr-core</code>, <code>tqr-packs</code>). All repository counts and star milestones above are strictly <code>@skupriienko</code>-scoped.</sub>
 </p>

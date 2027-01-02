@@ -2,7 +2,7 @@
   <rect width="1200" height="370" rx="14" fill="#FAF9F6"/>
   <rect x="1" y="1" width="1198" height="368" rx="13" fill="none" stroke="#E2DFD7" stroke-width="1.5"/>
   <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.2" fill="#047857">
-    5-LAYER DETERMINISTIC SYSTEMS &amp; FORMAL VERIFICATION STACK · 0 PYTHON DEPS · #![forbid(unsafe_code)] RUST
+    5-LAYER STACK · 161 PUBLIC REPOS (159 TOOLS + 2 HUB) · 23 LAB WORKBENCHES + PRAVOPYS · 151 ★
   </text>
 
   <!-- L1 -->
